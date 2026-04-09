@@ -1,0 +1,12 @@
+# Proteksi file koneksi
+<Files "koneksi.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Aktifkan RewriteEngine
+RewriteEngine On
+
+# Security Headers
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "DENY"
